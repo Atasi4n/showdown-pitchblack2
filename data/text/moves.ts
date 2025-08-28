@@ -1251,7 +1251,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	cut: {
 		name: "Cut",
-		shortDesc: "No additional effect.",
+		desc: "Has a higher chance for a critical hit.",
+		shortDesc: "High critical hit ratio.",
 	},
 	darkestlariat: {
 		name: "Darkest Lariat",
@@ -1568,7 +1569,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	dragonclaw: {
 		name: "Dragon Claw",
-		shortDesc: "No additional effect.",
+		desc: "Has a high chance for a critical hit.",
+		shortDesc: "High critical hit ratio.",
 	},
 	dragondance: {
 		name: "Dragon Dance",
@@ -2841,7 +2843,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	hail: {
 		name: "Hail",
 		desc: "For 5 turns, the weather becomes Hail. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are an Ice type or have the Ice Body, Magic Guard, Overcoat, or Snow Cloak Abilities. Lasts for 8 turns if the user is holding Icy Rock. Fails if the current weather is Hail.",
-		shortDesc: "For 5 turns, hail crashes down.",
+		shortDesc: "For 5 turns, hail crashes down. Usually goes first.",
 		gen4: {
 			desc: "For 5 turns, the weather becomes Hail. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are an Ice type or have the Ice Body, Magic Guard, or Snow Cloak Abilities. Lasts for 8 turns if the user is holding Icy Rock. Fails if the current weather is Hail.",
 		},
@@ -3558,8 +3560,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	leaftornado: {
 		name: "Leaf Tornado",
-		desc: "Has a 50% chance to lower the target's accuracy by 1 stage.",
-		shortDesc: "50% chance to lower the target's accuracy by 1.",
+		desc: "Has a 30% chance to lower the target's accuracy by 1 stage.",
+		shortDesc: "30% chance to lower the target's accuracy by 1.",
 	},
 	leechlife: {
 		name: "Leech Life",
@@ -4508,8 +4510,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	octazooka: {
 		name: "Octazooka",
-		desc: "Has a 50% chance to lower the target's accuracy by 1 stage.",
-		shortDesc: "50% chance to lower the target's accuracy by 1.",
+		desc: "Has a 50% chance to lower the target's speed by 1 stage. Has a high critical hit ratio.",
+		shortDesc: "50% chance to lower the target's Spe by 1. High critical hit ratio.",
 	},
 	octolock: {
 		name: "Octolock",
@@ -4723,8 +4725,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Has a 50% chance to badly poison the target.",
 		shortDesc: "50% chance to badly poison the target.",
 		gen5: {
-			desc: "Has a 30% chance to badly poison the target.",
-			shortDesc: "30% chance to badly poison the target.",
+			desc: "Has a 50% chance to badly poison the target.",
+			shortDesc: "50% chance to badly poison the target.",
 		},
 	},
 	poisongas: {
@@ -4810,7 +4812,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	powergem: {
 		name: "Power Gem",
-		shortDesc: "No additional effect.",
+		shortDesc: "10% chance to drop SpD by 1 stage.",
 	},
 	powersplit: {
 		name: "Power Split",
@@ -4963,8 +4965,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	psyshieldbash: {
 		name: "Psyshield Bash",
-		desc: "Has a 100% chance to raise the user's Defense by 1 stage.",
-		shortDesc: "100% chance to raise the user's Defense by 1.",
+		desc: "Has a 55% chance to raise the user's Defense and Special Defense by 1 stage.",
+		shortDesc: "55% chance to raise the user's Defense and Special Defense by 1.",
 	},
 	psyshock: {
 		name: "Psyshock",
@@ -5115,7 +5117,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	raindance: {
 		name: "Rain Dance",
 		desc: "For 5 turns, the weather becomes Rain Dance. The damage of Water-type attacks is multiplied by 1.5 and the damage of Fire-type attacks is multiplied by 0.5 during the effect. Lasts for 8 turns if the user is holding Damp Rock. Fails if the current weather is Rain Dance.",
-		shortDesc: "For 5 turns, heavy rain powers Water moves.",
+		shortDesc: "For 5 turns, heavy rain powers Water moves. Usually goes first.",
 		gen3: {
 			desc: "For 5 turns, the weather becomes Rain Dance. The damage of Water-type attacks is multiplied by 1.5 and the damage of Fire-type attacks is multiplied by 0.5 during the effect. Fails if the current weather is Rain Dance.",
 		},
@@ -5368,8 +5370,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	rocksmash: {
 		name: "Rock Smash",
-		desc: "Has a 50% chance to lower the target's Defense by 1 stage.",
-		shortDesc: "50% chance to lower the target's Defense by 1.",
+		desc: "Has a 100% chance to lower the target's Defense by 1 stage.",
+		shortDesc: "100% chance to lower the target's Defense by 1.",
 	},
 	rockthrow: {
 		name: "Rock Throw",
@@ -5500,7 +5502,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	sandstorm: {
 		name: "Sandstorm",
 		desc: "For 5 turns, the weather becomes Sandstorm. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are a Ground, Rock, or Steel type, or have the Magic Guard, Overcoat, Sand Force, Sand Rush, or Sand Veil Abilities. During the effect, the Special Defense of Rock-type Pokemon is multiplied by 1.5 when taking damage from a special attack. Lasts for 8 turns if the user is holding Smooth Rock. Fails if the current weather is Sandstorm.",
-		shortDesc: "For 5 turns, a sandstorm rages. Rock: 1.5x SpD.",
+		shortDesc: "For 5 turns, a sandstorm rages. Rock: 1.5x SpD. Usually goes first.",
 		gen4: {
 			desc: "For 5 turns, the weather becomes Sandstorm. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are a Ground, Rock, or Steel type, or have the Magic Guard or Sand Veil Abilities. During the effect, the Special Defense of Rock-type Pokemon is multiplied by 1.5 when taking damage from a special attack. Lasts for 8 turns if the user is holding Smooth Rock. Fails if the current weather is Sandstorm.",
 		},
@@ -6423,7 +6425,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	strength: {
 		name: "Strength",
-		shortDesc: "No additional effect.",
+		shortDesc: "20% chance to raise Atk by 1.",
 	},
 	strengthsap: {
 		name: "Strength Sap",
@@ -6535,7 +6537,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	sunnyday: {
 		name: "Sunny Day",
 		desc: "For 5 turns, the weather becomes Sunny Day. The damage of Fire-type attacks is multiplied by 1.5 and the damage of Water-type attacks is multiplied by 0.5 during the effect. Lasts for 8 turns if the user is holding Heat Rock. Fails if the current weather is Sunny Day.",
-		shortDesc: "For 5 turns, intense sunlight powers Fire moves.",
+		shortDesc: "For 5 turns, intense sunlight powers Fire moves. Usually goes first.",
 		gen3: {
 			desc: "For 5 turns, the weather becomes Sunny Day. The damage of Fire-type attacks is multiplied by 1.5 and the damage of Water-type attacks is multiplied by 0.5 during the effect. Fails if the current weather is Sunny Day.",
 		},
@@ -7130,7 +7132,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	tripleaxel: {
 		name: "Triple Axel",
-		desc: "Hits three times. Power increases to 40 for the second hit and 60 for the third. This move checks accuracy for each hit, and the attack ends if the target avoids a hit. If one of the hits breaks the target's substitute, it will take damage for the remaining hits. If the user has the Skill Link Ability, this move will always hit three times.",
+		desc: "Hits three times. Power increases to 40 for the second hit and 50 for the third. This move checks accuracy for each hit, and the attack ends if the target avoids a hit. If one of the hits breaks the target's substitute, it will take damage for the remaining hits. If the user has the Skill Link Ability, this move will always hit three times.",
 		shortDesc: "Hits 3 times. Each hit can miss, but power rises.",
 	},
 	tripledive: {
@@ -7470,8 +7472,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	wildcharge: {
 		name: "Wild Charge",
-		desc: "If the target lost HP, the user takes recoil damage equal to 1/4 the HP lost by the target, rounded half up, but not less than 1 HP.",
-		shortDesc: "Has 1/4 recoil.",
+		shortDesc: "No additional effect.",
 	},
 	willowisp: {
 		name: "Will-O-Wisp",
@@ -7575,7 +7576,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	xscissor: {
 		name: "X-Scissor",
-		shortDesc: "No additional effect.",
+		desc: "Has a high chance for a critical hit.",
+		shortDesc: "High critical hit ratio.",
 	},
 	yawn: {
 		name: "Yawn",

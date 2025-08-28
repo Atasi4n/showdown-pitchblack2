@@ -21,7 +21,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	absorb: {
 		num: 71,
 		accuracy: 100,
-		basePower: 20,
+		basePower: 35,
 		category: "Special",
 		name: "Absorb",
 		pp: 25,
@@ -50,7 +50,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	acid: {
 		num: 51,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 35,
 		category: "Special",
 		name: "Acid",
 		pp: 30,
@@ -250,7 +250,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 60,
 		category: "Special",
 		name: "Air Cutter",
-		pp: 25,
+		pp: 15,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1, slicing: 1, wind: 1 },
 		critRatio: 2,
@@ -265,7 +265,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 75,
 		category: "Special",
 		name: "Air Slash",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, distance: 1, metronome: 1, slicing: 1 },
 		secondary: {
@@ -528,8 +528,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	aquatail: {
 		num: 401,
-		accuracy: 90,
-		basePower: 90,
+		accuracy: 100,
+		basePower: 85,
 		category: "Physical",
 		name: "Aqua Tail",
 		pp: 10,
@@ -562,7 +562,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	armthrust: {
 		num: 292,
 		accuracy: 100,
-		basePower: 15,
+		basePower: 20,
 		category: "Physical",
 		name: "Arm Thrust",
 		pp: 20,
@@ -687,7 +687,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	astonish: {
 		num: 310,
 		accuracy: 100,
-		basePower: 30,
+		basePower: 35,
 		category: "Physical",
 		name: "Astonish",
 		pp: 15,
@@ -789,7 +789,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	aurasphere: {
 		num: 396,
 		accuracy: true,
-		basePower: 80,
+		basePower: 90,
 		category: "Special",
 		name: "Aura Sphere",
 		pp: 20,
@@ -839,7 +839,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	aurorabeam: {
 		num: 62,
 		accuracy: 100,
-		basePower: 65,
+		basePower: 75,
 		category: "Special",
 		name: "Aurora Beam",
 		pp: 20,
@@ -1401,7 +1401,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 60,
 		category: "Physical",
 		name: "Bite",
-		pp: 25,
+		pp: 20,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, bite: 1 },
 		secondary: {
@@ -1479,7 +1479,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	blazekick: {
 		num: 299,
-		accuracy: 90,
+		accuracy: 95,
 		basePower: 85,
 		category: "Physical",
 		name: "Blaze Kick",
@@ -1517,7 +1517,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	bleakwindstorm: {
 		num: 846,
-		accuracy: 80,
+		accuracy: 85,
 		basePower: 100,
 		category: "Special",
 		name: "Bleakwind Storm",
@@ -1957,7 +1957,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	bubblebeam: {
 		num: 61,
 		accuracy: 100,
-		basePower: 65,
+		basePower: 70,
 		category: "Special",
 		name: "Bubble Beam",
 		pp: 20,
@@ -2023,7 +2023,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Bulk Up",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: { snatch: 1, metronome: 1 },
 		boosts: {
@@ -2061,7 +2061,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Physical",
 		name: "Bullet Punch",
-		pp: 30,
+		pp: 20,
 		priority: 1,
 		flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
 		secondary: null,
@@ -2214,7 +2214,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Calm Mind",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: { snatch: 1, metronome: 1 },
 		boosts: {
@@ -2398,11 +2398,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	chargebeam: {
 		num: 451,
-		accuracy: 90,
+		accuracy: 100,
 		basePower: 50,
 		category: "Special",
 		name: "Charge Beam",
-		pp: 10,
+		pp: 15,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -2438,11 +2438,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	chatter: {
 		num: 448,
 		accuracy: 100,
-		basePower: 65,
+		basePower: 75,
 		category: "Special",
 		isNonstandard: "Past",
 		name: "Chatter",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: {
 			protect: 1, mirror: 1, sound: 1, distance: 1, bypasssub: 1,
@@ -2842,7 +2842,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 50,
 		category: "Special",
 		name: "Confusion",
-		pp: 25,
+		pp: 20,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -3217,7 +3217,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 60,
 		category: "Physical",
 		name: "Covet",
-		pp: 25,
+		pp: 20,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, failmefirst: 1, noassist: 1, failcopycat: 1 },
 		onAfterHit(target, source, move) {
@@ -3239,7 +3239,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		},
 		secondary: null,
 		target: "normal",
-		type: "Normal",
+		type: "Fairy",
 		contestType: "Cute",
 	},
 	crabhammer: {
@@ -3307,10 +3307,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	crosspoison: {
 		num: 440,
 		accuracy: 100,
-		basePower: 70,
+		basePower: 80,
 		category: "Physical",
 		name: "Cross Poison",
-		pp: 20,
+		pp: 15,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1 },
 		secondary: {
@@ -3328,7 +3328,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Physical",
 		name: "Crunch",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, bite: 1 },
 		secondary: {
@@ -3428,6 +3428,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		zMove: { effect: 'curse' },
 		contestType: "Tough",
 	},
+	// Is grass type and has higher crit ratio
 	cut: {
 		num: 15,
 		accuracy: 95,
@@ -3438,9 +3439,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		pp: 30,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1 },
+		critRatio: 2,
 		secondary: null,
 		target: "normal",
-		type: "Normal",
+		type: "Grass",
 		contestType: "Cool",
 	},
 	darkestlariat: {
@@ -3461,11 +3463,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	darkpulse: {
 		num: 399,
-		accuracy: 100,
+		accuracy: true,
 		basePower: 80,
 		category: "Special",
 		name: "Dark Pulse",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, distance: 1, metronome: 1, pulse: 1 },
 		secondary: {
@@ -3478,7 +3480,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	darkvoid: {
 		num: 464,
-		accuracy: 50,
+		accuracy: 90,
 		basePower: 0,
 		category: "Status",
 		name: "Dark Void",
@@ -3889,7 +3891,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	dive: {
 		num: 291,
 		accuracy: 100,
-		basePower: 80,
+		basePower: 100,
 		category: "Physical",
 		name: "Dive",
 		pp: 10,
@@ -4191,7 +4193,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	dragonbreath: {
 		num: 225,
 		accuracy: 100,
-		basePower: 60,
+		basePower: 70,
 		category: "Special",
 		name: "Dragon Breath",
 		pp: 20,
@@ -4240,12 +4242,13 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	dragonclaw: {
 		num: 337,
 		accuracy: 100,
-		basePower: 80,
+		basePower: 85,
 		category: "Physical",
 		name: "Dragon Claw",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		critRatio: 2,
 		secondary: null,
 		target: "normal",
 		type: "Dragon",
@@ -4321,7 +4324,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	dragonpulse: {
 		num: 406,
 		accuracy: 100,
-		basePower: 85,
+		basePower: 90,
 		category: "Special",
 		name: "Dragon Pulse",
 		pp: 10,
@@ -4350,7 +4353,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	dragonrush: {
 		num: 407,
-		accuracy: 75,
+		accuracy: 80,
 		basePower: 100,
 		category: "Physical",
 		name: "Dragon Rush",
@@ -4367,7 +4370,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	dragontail: {
 		num: 525,
-		accuracy: 90,
+		accuracy: 95,
 		basePower: 60,
 		category: "Physical",
 		name: "Dragon Tail",
@@ -4382,7 +4385,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	drainingkiss: {
 		num: 577,
 		accuracy: 100,
-		basePower: 50,
+		basePower: 60,
 		category: "Special",
 		name: "Draining Kiss",
 		pp: 10,
@@ -4572,7 +4575,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	echoedvoice: {
 		num: 497,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 50,
 		basePowerCallback(pokemon, target, move) {
 			let bp = move.basePower;
 			if (this.field.pseudoWeather.echoedvoice) {
@@ -5168,7 +5171,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Special",
 		name: "Extrasensory",
-		pp: 20,
+		pp: 15,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -5331,7 +5334,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	falseswipe: {
 		num: 206,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 30,
 		category: "Physical",
 		name: "False Swipe",
 		pp: 40,
@@ -5646,7 +5649,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 75,
 		category: "Physical",
 		name: "Fire Punch",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
 		secondary: {
@@ -5794,7 +5797,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	flamecharge: {
 		num: 488,
 		accuracy: 100,
-		basePower: 50,
+		basePower: 60,
 		category: "Physical",
 		name: "Flame Charge",
 		pp: 20,
@@ -5815,10 +5818,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	flamewheel: {
 		num: 172,
 		accuracy: 100,
-		basePower: 60,
+		basePower: 75,
 		category: "Physical",
 		name: "Flame Wheel",
-		pp: 25,
+		pp: 20,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, defrost: 1, metronome: 1 },
 		secondary: {
@@ -5835,7 +5838,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 90,
 		category: "Special",
 		name: "Flamethrower",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -5886,7 +5889,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	flashcannon: {
 		num: 430,
 		accuracy: 100,
-		basePower: 80,
+		basePower: 90,
 		category: "Special",
 		name: "Flash Cannon",
 		pp: 10,
@@ -6105,8 +6108,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	fly: {
 		num: 19,
-		accuracy: 95,
-		basePower: 90,
+		accuracy: 85,
+		basePower: 100,
 		category: "Physical",
 		name: "Fly",
 		pp: 15,
@@ -6188,7 +6191,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Focus Energy",
-		pp: 30,
+		pp: 20,
 		priority: 0,
 		flags: { snatch: 1, metronome: 1 },
 		volatileStatus: 'focusenergy',
@@ -6480,7 +6483,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	frostbreath: {
 		num: 524,
 		accuracy: 90,
-		basePower: 60,
+		basePower: 50,
 		category: "Special",
 		name: "Frost Breath",
 		pp: 10,
@@ -6530,7 +6533,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	furycutter: {
 		num: 210,
 		accuracy: 95,
-		basePower: 40,
+		basePower: 25,
 		basePowerCallback(pokemon, target, move) {
 			if (!pokemon.volatiles['furycutter'] || move.hit === 1) {
 				pokemon.addVolatile('furycutter');
@@ -6691,12 +6694,12 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	geargrind: {
 		num: 544,
-		accuracy: 85,
-		basePower: 50,
+		accuracy: 95,
+		basePower: 65,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Gear Grind",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		multihit: 2,
@@ -6793,7 +6796,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	gigadrain: {
 		num: 202,
 		accuracy: 100,
-		basePower: 75,
+		basePower: 80,
 		category: "Special",
 		name: "Giga Drain",
 		pp: 10,
@@ -6866,8 +6869,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	glaciate: {
 		num: 549,
-		accuracy: 95,
-		basePower: 65,
+		accuracy: 100,
+		basePower: 85,
 		category: "Special",
 		name: "Glaciate",
 		pp: 10,
@@ -7918,7 +7921,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	grasswhistle: {
 		num: 320,
-		accuracy: 55,
+		accuracy: 65,
 		basePower: 0,
 		category: "Status",
 		isNonstandard: "Past",
@@ -8326,7 +8329,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Special",
 		name: "Gust",
-		pp: 35,
+		pp: 25,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, distance: 1, metronome: 1, wind: 1 },
 		secondary: null,
@@ -8364,8 +8367,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		category: "Status",
 		isNonstandard: "Past",
 		name: "Hail",
-		pp: 10,
-		priority: 0,
+		pp: 2,
+		priority: 1,
 		flags: { metronome: 1 },
 		weather: 'hail',
 		secondary: null,
@@ -8524,7 +8527,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	headsmash: {
 		num: 457,
-		accuracy: 80,
+		accuracy: 85,
 		basePower: 150,
 		category: "Physical",
 		name: "Head Smash",
@@ -8725,7 +8728,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 			return success;
 		},
 		secondary: null,
-		target: "any",
+		target: "adjacentAllyOrSelf", // Can't target enemies
 		type: "Psychic",
 		zMove: { effect: 'clearnegativeboost' },
 		contestType: "Beautiful",
@@ -8733,11 +8736,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	heartstamp: {
 		num: 531,
 		accuracy: 100,
-		basePower: 60,
+		basePower: 75,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Heart Stamp",
-		pp: 25,
+		pp: 15,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -8925,7 +8928,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		},
 		category: "Special",
 		name: "Hex",
-		pp: 10,
+		pp: 15,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: null,
@@ -9360,11 +9363,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	hurricane: {
 		num: 542,
-		accuracy: 70,
+		accuracy: 80,
 		basePower: 110,
 		category: "Special",
 		name: "Hurricane",
-		pp: 10,
+		pp: 5,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, distance: 1, metronome: 1, wind: 1 },
 		onModifyMove(move, pokemon, target) {
@@ -9737,7 +9740,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 75,
 		category: "Physical",
 		name: "Ice Punch",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
 		secondary: {
@@ -9754,7 +9757,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Physical",
 		name: "Ice Shard",
-		pp: 30,
+		pp: 20,
 		priority: 1,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: null,
@@ -9916,7 +9919,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	inferno: {
 		num: 517,
-		accuracy: 50,
+		accuracy: 65,
 		basePower: 100,
 		category: "Special",
 		name: "Inferno",
@@ -10181,7 +10184,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	judgment: {
 		num: 449,
 		accuracy: 100,
-		basePower: 100,
+		basePower: 150,
 		category: "Special",
 		name: "Judgment",
 		pp: 10,
@@ -10552,8 +10555,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	leaftornado: {
 		num: 536,
-		accuracy: 90,
-		basePower: 65,
+		accuracy: 100,
+		basePower: 70,
 		category: "Special",
 		isNonstandard: "Past",
 		name: "Leaf Tornado",
@@ -10561,7 +10564,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
-			chance: 50,
+			chance: 30,
 			boosts: {
 				accuracy: -1,
 			},
@@ -10661,7 +10664,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 30,
 		category: "Physical",
 		name: "Lick",
-		pp: 30,
+		pp: 25,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -11046,7 +11049,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Physical",
 		name: "Mach Punch",
-		pp: 30,
+		pp: 20,
 		priority: 1,
 		flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
 		secondary: null,
@@ -11201,7 +11204,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	magmastorm: {
 		num: 463,
 		accuracy: 75,
-		basePower: 100,
+		basePower: 120,
 		category: "Special",
 		name: "Magma Storm",
 		pp: 5,
@@ -11985,7 +11988,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	megadrain: {
 		num: 72,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 55,
 		category: "Special",
 		name: "Mega Drain",
 		pp: 15,
@@ -12192,7 +12195,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	meteormash: {
 		num: 309,
 		accuracy: 90,
-		basePower: 90,
+		basePower: 95,
 		category: "Physical",
 		name: "Meteor Mash",
 		pp: 10,
@@ -12817,7 +12820,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	mountaingale: {
 		num: 836,
-		accuracy: 85,
+		accuracy: 90,
 		basePower: 100,
 		category: "Physical",
 		name: "Mountain Gale",
@@ -12873,10 +12876,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	mudslap: {
 		num: 189,
 		accuracy: 100,
-		basePower: 20,
+		basePower: 30,
 		category: "Special",
 		name: "Mud-Slap",
-		pp: 10,
+		pp: 20,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -13106,13 +13109,13 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	needlearm: {
 		num: 302,
 		accuracy: 100,
-		basePower: 60,
+		basePower: 75,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Needle Arm",
 		pp: 15,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		flags: { contact: 1, protect: 1, punch: 1, mirror: 1, metronome: 1 },
 		secondary: {
 			chance: 30,
 			volatileStatus: 'flinch',
@@ -13399,17 +13402,18 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	octazooka: {
 		num: 190,
 		accuracy: 85,
-		basePower: 65,
+		basePower: 90,
 		category: "Special",
 		isNonstandard: "Past",
 		name: "Octazooka",
-		pp: 10,
+		pp: 5,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		critRatio: 2,
 		secondary: {
 			chance: 50,
 			boosts: {
-				accuracy: -1,
+				spe: -1,
 			},
 		},
 		target: "normal",
@@ -13617,7 +13621,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	paraboliccharge: {
 		num: 570,
 		accuracy: 100,
-		basePower: 65,
+		basePower: 70,
 		category: "Special",
 		name: "Parabolic Charge",
 		pp: 20,
@@ -13944,7 +13948,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	poisonfang: {
 		num: 305,
 		accuracy: 100,
-		basePower: 50,
+		basePower: 65,
 		category: "Physical",
 		name: "Poison Fang",
 		pp: 15,
@@ -13960,11 +13964,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	poisongas: {
 		num: 139,
-		accuracy: 90,
+		accuracy: 100,
 		basePower: 0,
 		category: "Status",
 		name: "Poison Gas",
-		pp: 40,
+		pp: 20,
 		priority: 0,
 		flags: { protect: 1, reflectable: 1, mirror: 1, metronome: 1 },
 		status: 'psn',
@@ -13997,7 +14001,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Poison Powder",
-		pp: 35,
+		pp: 20,
 		priority: 0,
 		flags: { protect: 1, reflectable: 1, mirror: 1, metronome: 1, powder: 1 },
 		status: 'psn',
@@ -14010,10 +14014,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	poisonsting: {
 		num: 40,
 		accuracy: 100,
-		basePower: 15,
+		basePower: 30,
 		category: "Physical",
 		name: "Poison Sting",
-		pp: 35,
+		pp: 20,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -14027,10 +14031,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	poisontail: {
 		num: 342,
 		accuracy: 100,
-		basePower: 50,
+		basePower: 80,
 		category: "Physical",
 		name: "Poison Tail",
-		pp: 25,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		critRatio: 2,
@@ -14195,13 +14199,18 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	powergem: {
 		num: 408,
 		accuracy: 100,
-		basePower: 80,
+		basePower: 90,
 		category: "Special",
 		name: "Power Gem",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
-		secondary: null,
+		secondary: {
+			chance: 10,
+			boosts: {
+				spd: -1,
+			}
+		},
 		target: "normal",
 		type: "Rock",
 		contestType: "Beautiful",
@@ -14713,10 +14722,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	psychocut: {
 		num: 427,
 		accuracy: 100,
-		basePower: 70,
+		basePower: 90,
 		category: "Physical",
 		name: "Psycho Cut",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1, slicing: 1 },
 		critRatio: 2,
@@ -14750,6 +14759,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		zMove: { boost: { spa: 2 } },
 		contestType: "Clever",
 	},
+	// 55% boost to Def and SpD, bypassing sub, and breaking protect
 	psyshieldbash: {
 		num: 828,
 		accuracy: 90,
@@ -14758,12 +14768,15 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Psyshield Bash",
 		pp: 10,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		flags: { contact: 1, bypasssub: 1, mirror: 1, metronome: 1 },
+		breaksProtect: true,
+
 		secondary: {
-			chance: 100,
+			chance: 55,
 			self: {
 				boosts: {
 					def: 1,
+					spd: 1,
 				},
 			},
 		},
@@ -15000,7 +15013,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Physical",
 		name: "Quick Attack",
-		pp: 30,
+		pp: 20,
 		priority: 1,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: null,
@@ -15215,8 +15228,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Rain Dance",
-		pp: 5,
-		priority: 0,
+		pp: 2,
+		priority: 1,
 		flags: { metronome: 1 },
 		weather: 'RainDance',
 		secondary: null,
@@ -15295,7 +15308,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	razorshell: {
 		num: 534,
-		accuracy: 95,
+		accuracy: 100,
 		basePower: 75,
 		category: "Physical",
 		name: "Razor Shell",
@@ -15760,12 +15773,12 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	rockclimb: {
 		num: 431,
-		accuracy: 85,
-		basePower: 90,
+		accuracy: 95,
+		basePower: 80,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Rock Climb",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -15773,7 +15786,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 			volatileStatus: 'confusion',
 		},
 		target: "normal",
-		type: "Normal",
+		type: "Rock",
 		contestType: "Tough",
 	},
 	rockpolish: {
@@ -15814,14 +15827,14 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	rocksmash: {
 		num: 249,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 55,
 		category: "Physical",
 		name: "Rock Smash",
 		pp: 15,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		flags: { contact: 1, protect: 1, punch: 1, mirror: 1, metronome: 1 },
 		secondary: {
-			chance: 50,
+			chance: 100,
 			boosts: {
 				def: -1,
 			},
@@ -15924,7 +15937,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	rollout: {
 		num: 205,
 		accuracy: 90,
-		basePower: 30,
+		basePower: 40,
 		basePowerCallback(pokemon, target, move) {
 			let bp = move.basePower;
 			const rolloutData = pokemon.volatiles['rollout'];
@@ -16246,7 +16259,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	sandsearstorm: {
 		num: 848,
-		accuracy: 80,
+		accuracy: 85,
 		basePower: 100,
 		category: "Special",
 		name: "Sandsear Storm",
@@ -16271,8 +16284,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Sandstorm",
-		pp: 10,
-		priority: 0,
+		pp: 2,
+		priority: 1,
 		flags: { metronome: 1, wind: 1 },
 		weather: 'Sandstorm',
 		secondary: null,
@@ -16337,7 +16350,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Special",
 		name: "Scald",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, defrost: 1, metronome: 1 },
 		thawsTarget: true,
@@ -16605,7 +16618,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Special",
 		name: "Shadow Ball",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 		secondary: {
@@ -16641,7 +16654,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	shadowclaw: {
 		num: 421,
 		accuracy: 100,
-		basePower: 70,
+		basePower: 90,
 		category: "Physical",
 		name: "Shadow Claw",
 		pp: 15,
@@ -16686,7 +16699,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	shadowpunch: {
 		num: 325,
 		accuracy: true,
-		basePower: 60,
+		basePower: 90,
 		category: "Physical",
 		name: "Shadow Punch",
 		pp: 20,
@@ -16703,7 +16716,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Physical",
 		name: "Shadow Sneak",
-		pp: 30,
+		pp: 20,
 		priority: 1,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: null,
@@ -17475,7 +17488,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 70,
 		category: "Physical",
 		name: "Slash",
-		pp: 20,
+		pp: 15,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1 },
 		critRatio: 2,
@@ -17541,10 +17554,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	sludge: {
 		num: 124,
 		accuracy: 100,
-		basePower: 65,
+		basePower: 70,
 		category: "Special",
 		name: "Sludge",
-		pp: 20,
+		pp: 15,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -17677,8 +17690,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	smog: {
 		num: 123,
-		accuracy: 70,
-		basePower: 30,
+		accuracy: 90,
+		basePower: 35,
 		category: "Special",
 		name: "Smog",
 		pp: 20,
@@ -17727,7 +17740,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	snarl: {
 		num: 555,
-		accuracy: 95,
+		accuracy: 100,
 		basePower: 55,
 		category: "Special",
 		name: "Snarl",
@@ -18421,7 +18434,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Spore",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, reflectable: 1, mirror: 1, metronome: 1, powder: 1 },
 		status: 'slp',
@@ -18530,12 +18543,12 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	steamroller: {
 		num: 537,
-		accuracy: 100,
-		basePower: 65,
+		accuracy: 90,
+		basePower: 100,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Steamroller",
-		pp: 20,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -18815,7 +18828,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	stormthrow: {
 		num: 480,
 		accuracy: 100,
-		basePower: 60,
+		basePower: 50,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Storm Throw",
@@ -18850,10 +18863,17 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Physical",
 		name: "Strength",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
-		secondary: null,
+		secondary: {
+			chance: 20,
+			self: {
+				boosts: {
+					atk: 1,
+				}
+			}
+		},
 		target: "normal",
 		type: "Normal",
 		contestType: "Tough",
@@ -18897,6 +18917,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		zMove: { boost: { spe: 1 } },
 		contestType: "Clever",
 	},
+	// Struggle is now fairy type
 	struggle: {
 		num: 165,
 		accuracy: true,
@@ -18917,7 +18938,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		struggleRecoil: true,
 		secondary: null,
 		target: "randomNormal",
-		type: "Normal",
+		type: "Fairy",
 		contestType: "Tough",
 	},
 	strugglebug: {
@@ -18964,11 +18985,11 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	stunspore: {
 		num: 78,
-		accuracy: 75,
+		accuracy: 90,
 		basePower: 0,
 		category: "Status",
 		name: "Stun Spore",
-		pp: 30,
+		pp: 20,
 		priority: 0,
 		flags: { protect: 1, reflectable: 1, mirror: 1, metronome: 1, powder: 1 },
 		status: 'par',
@@ -19091,7 +19112,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	suckerpunch: {
 		num: 389,
 		accuracy: 100,
-		basePower: 70,
+		basePower: 80,
 		category: "Physical",
 		name: "Sucker Punch",
 		pp: 5,
@@ -19115,8 +19136,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 0,
 		category: "Status",
 		name: "Sunny Day",
-		pp: 5,
-		priority: 0,
+		pp: 2,
+		priority: 1,
 		flags: { metronome: 1 },
 		weather: 'sunnyday',
 		secondary: null,
@@ -19527,10 +19548,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	tackle: {
 		num: 33,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 50,
 		category: "Physical",
 		name: "Tackle",
-		pp: 35,
+		pp: 30,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: null,
@@ -19792,7 +19813,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	technoblast: {
 		num: 546,
 		accuracy: 100,
-		basePower: 120,
+		basePower: 140,
 		category: "Special",
 		isNonstandard: "Past",
 		name: "Techno Blast",
@@ -20037,10 +20058,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	thief: {
 		num: 168,
 		accuracy: 100,
-		basePower: 60,
+		basePower: 50,
 		category: "Physical",
 		name: "Thief",
-		pp: 25,
+		pp: 15,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, failmefirst: 1, noassist: 1, failcopycat: 1 },
 		onAfterHit(target, source, move) {
@@ -20180,7 +20201,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 110,
 		category: "Special",
 		name: "Thunder",
-		pp: 10,
+		pp: 5,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		onModifyMove(move, pokemon, target) {
@@ -20209,7 +20230,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 90,
 		category: "Special",
 		name: "Thunderbolt",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -20301,7 +20322,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 75,
 		category: "Physical",
 		name: "Thunder Punch",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, punch: 1, metronome: 1 },
 		secondary: {
@@ -20318,7 +20339,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 40,
 		category: "Special",
 		name: "Thunder Shock",
-		pp: 30,
+		pp: 25,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -20763,12 +20784,13 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Fighting",
 	},
+	// Base power increases by 10 for each hit, from 30 up to 50
 	tripleaxel: {
 		num: 813,
 		accuracy: 90,
-		basePower: 20,
+		basePower: 30,
 		basePowerCallback(pokemon, target, move) {
-			return 20 * move.hit;
+			return 30 + 10 * move.hit;
 		},
 		category: "Physical",
 		name: "Triple Axel",
@@ -20902,7 +20924,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	twineedle: {
 		num: 41,
 		accuracy: 100,
-		basePower: 25,
+		basePower: 40,
 		category: "Physical",
 		isNonstandard: "Past",
 		name: "Twineedle",
@@ -20938,7 +20960,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	twister: {
 		num: 239,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 50,
 		category: "Special",
 		name: "Twister",
 		pp: 20,
@@ -21168,7 +21190,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	vinewhip: {
 		num: 22,
 		accuracy: 100,
-		basePower: 45,
+		basePower: 40,
 		category: "Physical",
 		name: "Vine Whip",
 		pp: 25,
@@ -21272,7 +21294,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Physical",
 		name: "Waterfall",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
@@ -21647,7 +21669,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	wildboltstorm: {
 		num: 847,
-		accuracy: 80,
+		accuracy: 85,
 		basePower: 100,
 		category: "Special",
 		name: "Wildbolt Storm",
@@ -21672,10 +21694,9 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 90,
 		category: "Physical",
 		name: "Wild Charge",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
-		recoil: [1, 4],
 		secondary: null,
 		target: "normal",
 		type: "Electric",
@@ -21928,9 +21949,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Physical",
 		name: "X-Scissor",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1 },
+		critRatio: 2,
 		secondary: null,
 		target: "normal",
 		type: "Bug",
@@ -21992,7 +22014,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 80,
 		category: "Physical",
 		name: "Zen Headbutt",
-		pp: 15,
+		pp: 10,
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		secondary: {
