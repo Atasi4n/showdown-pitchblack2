@@ -117,7 +117,7 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	mrmime: {
 		inherit: true,
 		types: [ "Psychic", "Fairy" ],
-		abilities: { 0: "Technician", 1: "Filter", H: "Soundproof" },
+		abilities: { 0: "Soundproof", 1: "Filter", H: "Technician" },
 	},
 	articuno: {
 		inherit: true,
@@ -1367,7 +1367,7 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	},
 	cacturne: {
 		inherit: true,
-		types: [ "Grass", "Ground" ],
+		types: [ "Grass", "Dark" ],
 		abilities: { 0: "Iron Barbs", 1: "Water Absorb", H: "Sand Veil" },
 	},
 	swablu: {
