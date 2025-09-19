@@ -1,5 +1,10 @@
 /config/*
 !/config/formats.ts
+!/config/avatars.json
+!/config/usergroups.csv
+!/config/config.js
+!/config/avatars
+!/config/custom-formats.ts
 /logs/**/*
 /test/modlogs
 /test/replays/*.html
